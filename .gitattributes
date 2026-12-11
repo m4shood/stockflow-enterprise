@@ -1,1 +1,2 @@
 *.sql linguist-detectable=true linguist-language=SQL
+*.css linguist-detectable=true linguist-language=CSS
