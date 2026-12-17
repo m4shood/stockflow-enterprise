@@ -219,6 +219,15 @@ Also run `npm run build` in `frontend` and check the browser workflows. A succes
 
 StockFlow is a local portfolio MVP, not a production-hardened service. Purchase orders support full receipt rather than partial deliveries. Low-stock alerts cover existing inventory rows and may include inactive test products. Audit triggers identify the database connection account; stock adjustments additionally record the authenticated website user. Individual actor attribution for transfers and purchase orders, public registration, password recovery, refresh tokens and deployment hardening are outside the current scope. The screenshots include retained integration-test history. No performance or security certification is claimed.
 
+## Reporting Issues
+
+If you encounter a bug or installation issue, please open a GitHub issue with:
+
+- Steps to reproduce the problem
+- Node.js and MySQL versions
+- Relevant error messages
+
+Remove any passwords or database credentials before sharing logs.
 ---
 
 Developed by **Mashood Umar** · [GitHub](https://github.com/m4shood)
